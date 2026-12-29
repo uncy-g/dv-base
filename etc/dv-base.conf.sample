@@ -1,0 +1,9 @@
+# dv-base configuration
+#
+# This file is a template. The installer does not overwrite
+# an existing deployment configuration.
+
+DV_BASE_ENABLED=true
+
+# Logging level: debug, info, warn, error
+DV_LOG_LEVEL=info

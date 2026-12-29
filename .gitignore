@@ -1,0 +1,7 @@
+# Editor and operating system files
+*~
+*.swp
+.DS_Store
+
+# Local development configuration
+*.local
