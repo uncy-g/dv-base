@@ -24,8 +24,10 @@ install_files() {
     log_info "Installing dv-base files"
 
     for directory in bin sbin lib; do
-        cp -a "${SOURCE_DIR}/${directory}/." \
-            "${DV_BASE}/${directory}/"
+	if [[ -d "${SOURCE_DIR}/${directory}" ]]; then
+            cp -a "${SOURCE_DIR}/${directory}/." \
+               "${DV_BASE}/${directory}/"
+	fi
     done
 
     install -o root -g root -m 0644 \
