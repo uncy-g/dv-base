@@ -17,7 +17,7 @@ install_directories() {
         "${DV_BASE}/etc" \
         "${DV_STATE}" \
         "${DV_LOG}" \
-        "${DV_ROOT}/dvbuild"
+        "${DV_ROOT}/lib"
 }
 
 install_files() {
@@ -28,6 +28,10 @@ install_files() {
             "${DV_BASE}/${directory}/"
     done
 
+    install -o root -g root -m 0644 \
+        "${SOURCE_DIR}/lib/common.sh" \
+        "${DV_ROOT}/lib/common.sh"
+    
     find "${SOURCE_DIR}/etc" -maxdepth 1 -type f \
         -name '*.sample' \
         -exec install -o root -g root -m 0640 \

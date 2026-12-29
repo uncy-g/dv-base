@@ -38,7 +38,7 @@ Initial supported platform:
 
 Installed software:
 
-    /opt/dv/dv-base/
+    /opt/dv/dvbase/
 
 Shared operational state:
 
@@ -50,7 +50,7 @@ Shared logs:
 
 Build definitions and tooling:
 
-    /opt/dv/dvbuild/
+    /opt/dv/build/dv-build
 
 Individual DV components are installed in their own directories under
 `/opt/dv/`, using their component names.

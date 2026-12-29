@@ -3,7 +3,7 @@
 # dv-base common functions
 
 DV_ROOT="/opt/dv"
-DV_BASE="/opt/dv/dv-base"
+DV_BASE="/opt/dv/dvbase"
 DV_STATE="/var/opt/dv"
 DV_LOG="/var/log/dv"
 
