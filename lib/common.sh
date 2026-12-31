@@ -41,3 +41,20 @@ require_debian() {
     [[ "${ID}" == "debian" && "${VERSION_ID}" == "13" ]] ||
         die "Debian 13 is required."
 }
+
+# Update the APT package index once per installer execution.
+# Pass "force" to explicitly refresh it again.
+update_package_index() {
+    local force="${1:-}"
+
+    if [[ "${DV_PACKAGE_INDEX_UPDATED:-false}" == "true" &&
+          "${force}" != "force" ]]; then
+        log_info "Package index already updated"
+        return 0
+    fi
+
+    log_info "Updating package index"
+    apt-get update
+
+    DV_PACKAGE_INDEX_UPDATED=true
+}
